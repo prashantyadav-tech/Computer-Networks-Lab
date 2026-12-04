@@ -34,8 +34,7 @@ public class BellmanFord
 
     public static void main(String[] args)
     {
-        int num_ver = 0;
-        int source;
+        int num_ver = 0, source;
         Scanner scanner = new Scanner(System.in);
         System.out.print("Enter the number of vertices: ");
         num_ver = scanner.nextInt();
