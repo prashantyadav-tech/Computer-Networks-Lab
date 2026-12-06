@@ -10,10 +10,10 @@ public class UserInputLeakyBucket
         Scanner in = new Scanner(System.in);
         System.out.println("Enter the number of packets");
         int n = in.nextInt();
-        System.out.println("Enter the packets");
+        System.out.println("Enter the size of each packet");
         for (i = 1; i <= n; i++)
             a[i] = in.nextInt();
-        System.out.println("\nClock\tPacket Size\tAccept/Drop\t\tSent\t\tRemaining\n");
+        System.out.println("\nClock\tPacket Size\tAccept/Drop\tSent\tRemaining\n");
         for (i = 1; i <= n; i++)
         {
             if (a[i] != 0)
@@ -44,9 +44,9 @@ public class UserInputLeakyBucket
             else
                 sent = 0;
             if (receive == -1)
-                System.out.println(+i + "\t\t" + a[i] + "\tdropped\t\t" + sent + "\t\t" + bucket_remainder);
+                System.out.println(+i + "\t\t" + a[i] + "\t  dropped\t" + sent + "\t" + bucket_remainder);
             else
-                System.out.println(+i + "\t\t" + a[i] + "\t\t" + receive + "\t\t" + sent + "\t\t" + bucket_remainder);
+                System.out.println(+i + "\t\t" + a[i] + "\t\t" + receive + "\t" + sent + "\t" + bucket_remainder);
         }
         in.close();
     }
