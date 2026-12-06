@@ -44,9 +44,9 @@ public class UserInputLeakyBucket
             else
                 sent = 0;
             if (receive == -1)
-                System.out.println(+i + "\t\t" + a[i] + "\t  dropped\t" + sent + "\t" + bucket_remainder);
+                System.out.println(i + "\t\t" + a[i] + "\t  dropped\t" + sent + "\t" + bucket_remainder);
             else
-                System.out.println(+i + "\t\t" + a[i] + "\t\t" + receive + "\t" + sent + "\t" + bucket_remainder);
+                System.out.println(i + "\t\t" + a[i] + "\t\t" + receive + "\t" + sent + "\t" + bucket_remainder);
         }
         in.close();
     }
