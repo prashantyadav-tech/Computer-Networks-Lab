@@ -29,6 +29,7 @@ public class BellmanFord
                     if (D[dn] > D[sn] + A[sn][dn])
                     {
                         System.out.println("The Graph contains negative egde cycle");
+                        return;
                     }
         for (int vertex = 1; vertex <= num_ver; vertex++)
             System.out.println("distance of source " + source + " to " + vertex + " is " + D[vertex]);
