@@ -27,7 +27,9 @@ public class BellmanFord
             for (int dn = 1; dn <= num_ver; dn++)
                 if (A[sn][dn] != MAX_VALUE)
                     if (D[dn] > D[sn] + A[sn][dn])
+                    {
                         System.out.println("The Graph contains negative egde cycle");
+                    }
         for (int vertex = 1; vertex <= num_ver; vertex++)
             System.out.println("distance of source " + source + " to " + vertex + " is " + D[vertex]);
     }
